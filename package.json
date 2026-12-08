@@ -1,6 +1,6 @@
 {
-  "name": "postgres",
-  "version": "4.2.0",
+  "name": "@m4xyms/postgres",
+  "version": "4.2.1",
   "description": "Fastest full featured PostgreSQL client for Node.js, Bun and Cloudflare Workers",
   "type": "module",
   "main": "src/index.js",
@@ -46,13 +46,16 @@
     "type": "individual",
     "url": "https://github.com/sponsors/porsager"
   },
-  "homepage": "https://github.com/porsager/postgres#readme",
+  "homepage": "https://github.com/M4xymS/postgres#readme",
   "bugs": {
-    "url": "https://github.com/porsager/postgres/issues"
+    "url": "https://github.com/M4xymS/postgres/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/porsager/postgres.git"
+    "url": "git+https://github.com/M4xymS/postgres.git"
   },
-  "license": "Unlicense"
+  "license": "Unlicense",
+  "publishConfig": {
+    "access": "public"
+  }
 }
